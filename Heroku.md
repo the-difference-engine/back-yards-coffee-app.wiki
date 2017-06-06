@@ -15,3 +15,13 @@ Assuming all tests and status checks are passing, deployments will occur automat
 * DEMO ENVIRONMENT: `git push demo demo:master`
  
 * PRODUCTION ENVIRONMENT: `git push prod master`
+
+It may be useful to manually deploy a feature branch to `qa` before merging to further test your changes.
+
+* `git push qa <branch-name>:master`
+
+## Useful commands
+
+* `heroku logs --remote <environment>`
+
+* `heroku run rails c --remote <environment>`
