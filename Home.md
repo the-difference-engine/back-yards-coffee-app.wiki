@@ -1,6 +1,6 @@
 ## Example workflow:
 
-> `<your-feature-branch>` >> `qa` >> `demo` >> `prod`
+> _<your-feature-branch>` >> `qa` >> `demo` >> `prod_
 
 * Start at the local repo's default branch. Our default development branch is `qa`:
 
@@ -24,4 +24,4 @@
 
 > `git push origin <branch-name>`
 
-* On github, open a pull request comparing <branch-name> against the default `qa` branch.
+* On github, open a pull request comparing `<branch-name>` against the default `qa` branch.
