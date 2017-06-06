@@ -1,7 +1,5 @@
 ## Example workflow:
 
-> _<your-feature-branch>` >> `qa` >> `demo` >> `prod_
-
 * Start at the local repo's default branch. Our default development branch is `qa`:
 
 > `git checkout qa`
