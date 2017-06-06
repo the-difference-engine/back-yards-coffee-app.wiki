@@ -1,4 +1,4 @@
-# Setup heroku remotes
+# Setup remotes
 You will need access from a heroku admin/owner to each app.
 
 * QA ENVIRONMENT: `heroku git:remote -a qa-back-yards-coffee -r qa`
