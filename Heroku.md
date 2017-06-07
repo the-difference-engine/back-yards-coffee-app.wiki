@@ -8,7 +8,7 @@ You will need access from a heroku admin/owner to each app.
 * PRODUCTION ENVIRONMENT: `heroku git:remote -a back-yards-coffee -r prod`
 
 ## Deployment
-Assuming all tests and status checks are passing, deployments will occur automatically after a pull request had been merged into one of the corresponding branches. Deployments can also be made from the command line using the following commands:
+Assuming all tests and status checks are passing, deployments will occur automatically via [Codeship](https://codeship.com/) after a pull request had been merged into one of the corresponding branches. Deployments can also be made from the command line using the following commands:
 
 * QA ENVIRONMENT: `git push qa qa:master`
  
