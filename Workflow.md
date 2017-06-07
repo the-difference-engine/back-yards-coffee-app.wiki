@@ -1,4 +1,4 @@
-## Example workflow:
+## Example [workflow](https://guides.github.com/introduction/flow/):
 
 * Start at the local repo's default branch. Our default development branch is `qa`:
 
