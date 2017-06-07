@@ -24,4 +24,4 @@
 
 * On github, open a pull request comparing `<branch-name>` against the default `qa` branch.
 
-Read more about git flow [here](https://guides.github.com/introduction/flow/).
+_Read more about git flow [here](https://guides.github.com/introduction/flow/)._
