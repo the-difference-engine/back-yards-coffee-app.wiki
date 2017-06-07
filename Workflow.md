@@ -1,4 +1,4 @@
-## Example [workflow](https://guides.github.com/introduction/flow/):
+## Example workflow:
 
 * Start at the local repo's default branch. Our default development branch is `qa`:
 
@@ -23,3 +23,5 @@
 > `git push origin <branch-name>`
 
 * On github, open a pull request comparing `<branch-name>` against the default `qa` branch.
+
+Read more about git flow [here](https://guides.github.com/introduction/flow/).
