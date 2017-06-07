@@ -1,4 +1,4 @@
-## Example workflow:
+## Example git workflow:
 
 * Start at the local repo's default branch. Our default development branch is `qa`:
 
@@ -10,7 +10,7 @@
 
 * Start work on a new feature by creating a new branch:
 
-> `git checkout -b <branch-name>`
+> `git checkout -b <your-branch-name>`
 
 * Stage and commit changes.
 
@@ -20,8 +20,12 @@
 
 * Push the branch to the remote repository.
 
-> `git push origin <branch-name>`
+> `git push origin <your-branch-name>`
 
-* On github, open a pull request comparing `<branch-name>` against the default `qa` branch.
+## Make a Pull Request
+
+* On github, open a pull request comparing `<your-branch-name>` against the default `qa` branch.  Please include a link to the trello card.
+
+* Make a request for your PR to be reviewed. Merging will be locked until the PR has been reviewed and approved by a team member.
 
 _Read more about git flow [here](https://guides.github.com/introduction/flow/)._
