@@ -18,6 +18,14 @@
 
 > `git commit -m "descriptive message"`
 
+* Testing before committing and pushing to GitHub. 
+
+> go to Tools/RuboCop/RuboCop Check Single File
+(once all errors fixed) 
+
+> run `rspec` 
+(if all tests pass proceed to push) 
+
 * Push the branch to the remote repository.
 
 > `git push origin <your-branch-name>`
