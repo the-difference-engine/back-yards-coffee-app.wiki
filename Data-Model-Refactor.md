@@ -11,7 +11,7 @@
       - cart_id
       - product_id
       - quantity
-    - belongs_to in cart
+    - belongs_to :cart
 
   - Change products table
     - add type field (subscription or one-time-buy)
