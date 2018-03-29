@@ -24,9 +24,9 @@
       - type: 'subscription'
       - interval: 'weekly'
 
-### How we could manage recurring orders (aka subscriptions)
-  - A new table called recurring orders, with a field called fufilled and another called due_date
-  - Upon PAYMENT of an order with a subscription line items, we have an after_save hook that will spawn a certain number of records based on the interval of the subscription. For a monthly sub, we would spawn 12 records, a weekly sub, 52 records, etc... There would be a field on this record called fufilled. Imagine a button that the admin presses once they charge the card in stripe.
+### How we could manage future orders (aka subscriptions)
+  - A new table called future_orders, with a field called fulfilled and another called due_date
+  - Upon PAYMENT of an order with a subscription line items, we have an after_save hook that will spawn a certain number of records based on the interval of the subscription. For a monthly sub, we would spawn 11 records (12 records initially, but only 11 future orders), a weekly sub, 51 records, etc... There would be a field on this record called fufilled. Imagine a button that the admin presses once they charge the card in stripe.
   - This is the tough one to figure out
 
 ### Next Steps
