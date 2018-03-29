@@ -4,6 +4,7 @@
     - remove product_id, quantity, grind_id, sku, name, price
     - add order_id field
     - has_one :order in model
+    - has_many :line_items
     - has_many :products, through: line_items
 
   - Create line_items table (the alternative of which is has_and_belongs_to_many between carts and products, I prefer a new table)
